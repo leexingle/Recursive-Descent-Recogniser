@@ -1,0 +1,24 @@
+Compilation Exception
+	Caused by File: Programs Folder\program2
+Expected token: begin, but found: IDENTIFIER at token 'begim' at line 1
+
+Compilation Exception
+	Caused by File: Programs Folder\program3
+Expected token: if, but found: EOF at token '' at line 11
+
+Compilation Exception
+	Caused by File: Programs Folder\program4
+Expected identifier/if/while/call/until/for but found: end at token 'end' at line 7
+
+Compilation Exception
+	Caused by File: Programs Folder\program5
+Expected token: loop, but found: ; at token ';' at line 7
+
+Compilation Exception
+	Caused by File: Programs Folder\program7
+Expected identifier/if/while/call/until/for but found: else at token 'else' at line 4
+
+Compilation Exception
+	Caused by File: Programs Folder\program8
+Expected token: EOF, but found: call at token 'call' at line 12
+
